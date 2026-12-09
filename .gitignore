@@ -1,4 +1,7 @@
+# Confidential data and secrets: never commit
+data/
+.env
+*.db
 .venv/
-app_data/
 __pycache__/
-*.py[cod]
+.pytest_cache/

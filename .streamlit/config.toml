@@ -1,7 +1,17 @@
+# Local-only: no usage statistics, listen on this computer only.
 [browser]
 gatherUsageStats = false
+serverAddress = "localhost"
 
 [server]
 address = "127.0.0.1"
-headless = true
 port = 8501
+headless = true
+maxUploadSize = 200
+enableXsrfProtection = true
+
+[global]
+showWarningOnDirectExecution = false
+
+[client]
+toolbarMode = "minimal"
